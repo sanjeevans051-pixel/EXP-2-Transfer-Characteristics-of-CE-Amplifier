@@ -21,10 +21,12 @@ i) Connect the circuit as per the circuit diagram.
 ii) Set IB and vary VCE in regular intervals of steps and note down the corresponding IC reading. Repeat the above procedure for different values of IB.
 iii) Plot the graph: VCE vs IC for a constant IB.
 
-circuit diagram:
+circuit diagram:<img width="1920" height="983" alt="Screenshot 2026-11-29 141229" src="https://github.com/user-attachments/assets/13d61c9f-742e-4af5-a357-823f34da3443" />
+
 
 
 simulation result:
+<img width="1920" height="1014" alt="Screenshot 2026-11-29 141252" src="https://github.com/user-attachments/assets/72cbebdd-b938-41df-94b1-1ef7b91d18d1" />
 
 
 
